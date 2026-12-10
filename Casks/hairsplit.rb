@@ -1,6 +1,6 @@
 cask "hairsplit" do
-  version "0.2.29"
-  sha256 "819e3feebe4acf719baf1d8f071221b7db04d2d1f982d9ec87619dc0d5a8907c"
+  version "0.2.30"
+  sha256 "806fd23db6cf837bd6f18f52abb08bfb5156633b8fc0f685cfc14b87659edf7f"
 
   url "https://hairsplit.com/download/Hairsplit_#{version}_universal.dmg"
   name "Hairsplit"
